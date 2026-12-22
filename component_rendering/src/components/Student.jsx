@@ -1,19 +1,18 @@
-const student = () => {
+const Student = () => {
     const subject = {};
 
     const studentData = [
         {
-            return"";
+            name: ""
         }
-        
-    ]
+    ];
 
-    return {
-        <></>
-    }
+    return (
+        <>
+            
+        </>
+    );
+};
 
-}
 
-return (
 
-)
